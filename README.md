@@ -1,4 +1,5 @@
-# Template README Hub - Cyber on a Shoestring: Building Wagyu Career Skills on a Ramen Budget
+# Template README Hub
+# Cyber on a Shoestring: Building Wagyu Career Skills on a Ramen Budget
 
 > **Review me in 2 minutes:** Jump to **[Quick Links](#-quick-links)**, then open any project’s Proof (rule/report/policy/screenshot) and the Result summary.
 
